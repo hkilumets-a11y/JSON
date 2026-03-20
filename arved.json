@@ -1,0 +1,704 @@
+{
+    "arved": [
+        {
+            "arve_id": 601,
+            "klient": "Juhan Tamm",
+            "summa": 453.93,
+            "tähtaeg": "2025-05-16",
+            "makstud": false
+        },
+        {
+            "arve_id": 602,
+            "klient": "Martin Kask",
+            "summa": 175.39,
+            "tähtaeg": "2025-05-06",
+            "makstud": false
+        },
+        {
+            "arve_id": 603,
+            "klient": "Kadri Pärn",
+            "summa": 457.53,
+            "tähtaeg": "2025-05-18",
+            "makstud": true
+        },
+        {
+            "arve_id": 604,
+            "klient": "Kadri Mänd",
+            "summa": 134.66,
+            "tähtaeg": "2025-03-15",
+            "makstud": true
+        },
+        {
+            "arve_id": 605,
+            "klient": "Annika Saar",
+            "summa": 56.55,
+            "tähtaeg": "2025-06-06",
+            "makstud": false
+        },
+        {
+            "arve_id": 606,
+            "klient": "Kadri Tamm",
+            "summa": 243.7,
+            "tähtaeg": "2025-03-30",
+            "makstud": true
+        },
+        {
+            "arve_id": 607,
+            "klient": "Kalle Nõmm",
+            "summa": 253.9,
+            "tähtaeg": "2025-03-28",
+            "makstud": true
+        },
+        {
+            "arve_id": 608,
+            "klient": "Juhan Tamm",
+            "summa": 168.85,
+            "tähtaeg": "2025-04-30",
+            "makstud": true
+        },
+        {
+            "arve_id": 609,
+            "klient": "Annika Pärn",
+            "summa": 97.93,
+            "tähtaeg": "2025-03-27",
+            "makstud": false
+        },
+        {
+            "arve_id": 610,
+            "klient": "Mari Kuusk",
+            "summa": 423.88,
+            "tähtaeg": "2025-03-29",
+            "makstud": false
+        },
+        {
+            "arve_id": 611,
+            "klient": "Laura Kuusk",
+            "summa": 414.26,
+            "tähtaeg": "2025-04-05",
+            "makstud": true
+        },
+        {
+            "arve_id": 612,
+            "klient": "Annika Tamm",
+            "summa": 186.15,
+            "tähtaeg": "2025-03-18",
+            "makstud": false
+        },
+        {
+            "arve_id": 613,
+            "klient": "Mari Lepp",
+            "summa": 98.48,
+            "tähtaeg": "2025-05-19",
+            "makstud": false
+        },
+        {
+            "arve_id": 614,
+            "klient": "Annika Lepp",
+            "summa": 296.99,
+            "tähtaeg": "2025-06-02",
+            "makstud": false
+        },
+        {
+            "arve_id": 615,
+            "klient": "Kalle Saar",
+            "summa": 171.41,
+            "tähtaeg": "2025-05-18",
+            "makstud": false
+        },
+        {
+            "arve_id": 616,
+            "klient": "Liina Maasikas",
+            "summa": 77.19,
+            "tähtaeg": "2025-03-27",
+            "makstud": false
+        },
+        {
+            "arve_id": 617,
+            "klient": "Martin Pärn",
+            "summa": 149.54,
+            "tähtaeg": "2025-03-13",
+            "makstud": false
+        },
+        {
+            "arve_id": 618,
+            "klient": "Annika Kask",
+            "summa": 431.8,
+            "tähtaeg": "2025-05-30",
+            "makstud": false
+        },
+        {
+            "arve_id": 619,
+            "klient": "Martin Mänd",
+            "summa": 333.35,
+            "tähtaeg": "2025-04-22",
+            "makstud": false
+        },
+        {
+            "arve_id": 620,
+            "klient": "Tõnu Nõmm",
+            "summa": 199.3,
+            "tähtaeg": "2025-03-26",
+            "makstud": true
+        },
+        {
+            "arve_id": 621,
+            "klient": "Laura Mänd",
+            "summa": 340.05,
+            "tähtaeg": "2025-05-04",
+            "makstud": false
+        },
+        {
+            "arve_id": 622,
+            "klient": "Liina Tamm",
+            "summa": 40.11,
+            "tähtaeg": "2025-04-15",
+            "makstud": false
+        },
+        {
+            "arve_id": 623,
+            "klient": "Annika Pärn",
+            "summa": 290.76,
+            "tähtaeg": "2025-06-02",
+            "makstud": false
+        },
+        {
+            "arve_id": 624,
+            "klient": "Martin Vaher",
+            "summa": 347.6,
+            "tähtaeg": "2025-03-17",
+            "makstud": false
+        },
+        {
+            "arve_id": 625,
+            "klient": "Siim Kuusk",
+            "summa": 23.43,
+            "tähtaeg": "2025-05-23",
+            "makstud": false
+        },
+        {
+            "arve_id": 626,
+            "klient": "Laura Vaher",
+            "summa": 113.65,
+            "tähtaeg": "2025-04-22",
+            "makstud": true
+        },
+        {
+            "arve_id": 627,
+            "klient": "Annika Nõmm",
+            "summa": 383.01,
+            "tähtaeg": "2025-06-06",
+            "makstud": true
+        },
+        {
+            "arve_id": 628,
+            "klient": "Siim Kuusk",
+            "summa": 231.36,
+            "tähtaeg": "2025-03-17",
+            "makstud": true
+        },
+        {
+            "arve_id": 629,
+            "klient": "Siim Saar",
+            "summa": 278.41,
+            "tähtaeg": "2025-04-03",
+            "makstud": false
+        },
+        {
+            "arve_id": 630,
+            "klient": "Tõnu Lepp",
+            "summa": 122.09,
+            "tähtaeg": "2025-05-18",
+            "makstud": false
+        },
+        {
+            "arve_id": 631,
+            "klient": "Annika Kask",
+            "summa": 447.01,
+            "tähtaeg": "2025-05-30",
+            "makstud": false
+        },
+        {
+            "arve_id": 632,
+            "klient": "Martin Pärn",
+            "summa": 112.21,
+            "tähtaeg": "2025-04-12",
+            "makstud": false
+        },
+        {
+            "arve_id": 633,
+            "klient": "Martin Nõmm",
+            "summa": 86.13,
+            "tähtaeg": "2025-05-27",
+            "makstud": false
+        },
+        {
+            "arve_id": 634,
+            "klient": "Mari Saar",
+            "summa": 357.63,
+            "tähtaeg": "2025-04-10",
+            "makstud": true
+        },
+        {
+            "arve_id": 635,
+            "klient": "Martin Pärn",
+            "summa": 414.99,
+            "tähtaeg": "2025-04-04",
+            "makstud": true
+        },
+        {
+            "arve_id": 636,
+            "klient": "Juhan Kuusk",
+            "summa": 453.42,
+            "tähtaeg": "2025-04-14",
+            "makstud": false
+        },
+        {
+            "arve_id": 637,
+            "klient": "Annika Kask",
+            "summa": 307.43,
+            "tähtaeg": "2025-05-16",
+            "makstud": true
+        },
+        {
+            "arve_id": 638,
+            "klient": "Kadri Maasikas",
+            "summa": 428.93,
+            "tähtaeg": "2025-06-07",
+            "makstud": true
+        },
+        {
+            "arve_id": 639,
+            "klient": "Kalle Kask",
+            "summa": 377.25,
+            "tähtaeg": "2025-03-15",
+            "makstud": true
+        },
+        {
+            "arve_id": 640,
+            "klient": "Kalle Vaher",
+            "summa": 87.29,
+            "tähtaeg": "2025-04-18",
+            "makstud": true
+        },
+        {
+            "arve_id": 641,
+            "klient": "Kalle Saar",
+            "summa": 206.45,
+            "tähtaeg": "2025-05-02",
+            "makstud": false
+        },
+        {
+            "arve_id": 642,
+            "klient": "Kadri Kask",
+            "summa": 97.49,
+            "tähtaeg": "2025-05-04",
+            "makstud": false
+        },
+        {
+            "arve_id": 643,
+            "klient": "Mari Tamm",
+            "summa": 277.56,
+            "tähtaeg": "2025-05-23",
+            "makstud": true
+        },
+        {
+            "arve_id": 644,
+            "klient": "Laura Maasikas",
+            "summa": 367.82,
+            "tähtaeg": "2025-05-17",
+            "makstud": true
+        },
+        {
+            "arve_id": 645,
+            "klient": "Martin Saar",
+            "summa": 261.16,
+            "tähtaeg": "2025-05-26",
+            "makstud": true
+        },
+        {
+            "arve_id": 646,
+            "klient": "Martin Pärn",
+            "summa": 309.27,
+            "tähtaeg": "2025-04-13",
+            "makstud": false
+        },
+        {
+            "arve_id": 647,
+            "klient": "Annika Mänd",
+            "summa": 85.96,
+            "tähtaeg": "2025-04-27",
+            "makstud": true
+        },
+        {
+            "arve_id": 648,
+            "klient": "Juhan Saar",
+            "summa": 340.59,
+            "tähtaeg": "2025-03-24",
+            "makstud": false
+        },
+        {
+            "arve_id": 649,
+            "klient": "Mari Kuusk",
+            "summa": 116.41,
+            "tähtaeg": "2025-03-18",
+            "makstud": true
+        },
+        {
+            "arve_id": 650,
+            "klient": "Kadri Lepp",
+            "summa": 125.34,
+            "tähtaeg": "2025-05-28",
+            "makstud": false
+        },
+        {
+            "arve_id": 651,
+            "klient": "Annika Vaher",
+            "summa": 56.85,
+            "tähtaeg": "2025-03-24",
+            "makstud": false
+        },
+        {
+            "arve_id": 652,
+            "klient": "Mari Kask",
+            "summa": 412.32,
+            "tähtaeg": "2025-03-15",
+            "makstud": true
+        },
+        {
+            "arve_id": 653,
+            "klient": "Kalle Saar",
+            "summa": 58.55,
+            "tähtaeg": "2025-05-20",
+            "makstud": false
+        },
+        {
+            "arve_id": 654,
+            "klient": "Juhan Saar",
+            "summa": 194.66,
+            "tähtaeg": "2025-04-06",
+            "makstud": true
+        },
+        {
+            "arve_id": 655,
+            "klient": "Laura Kask",
+            "summa": 154.55,
+            "tähtaeg": "2025-05-15",
+            "makstud": true
+        },
+        {
+            "arve_id": 656,
+            "klient": "Liina Kuusk",
+            "summa": 240.94,
+            "tähtaeg": "2025-04-13",
+            "makstud": true
+        },
+        {
+            "arve_id": 657,
+            "klient": "Kadri Vaher",
+            "summa": 203.73,
+            "tähtaeg": "2025-04-24",
+            "makstud": true
+        },
+        {
+            "arve_id": 658,
+            "klient": "Siim Pärn",
+            "summa": 11.73,
+            "tähtaeg": "2025-03-16",
+            "makstud": true
+        },
+        {
+            "arve_id": 659,
+            "klient": "Kadri Kuusk",
+            "summa": 313.56,
+            "tähtaeg": "2025-05-27",
+            "makstud": false
+        },
+        {
+            "arve_id": 660,
+            "klient": "Annika Lepp",
+            "summa": 174.44,
+            "tähtaeg": "2025-04-16",
+            "makstud": true
+        },
+        {
+            "arve_id": 661,
+            "klient": "Annika Kuusk",
+            "summa": 140.95,
+            "tähtaeg": "2025-05-30",
+            "makstud": false
+        },
+        {
+            "arve_id": 662,
+            "klient": "Siim Kask",
+            "summa": 355.48,
+            "tähtaeg": "2025-05-09",
+            "makstud": true
+        },
+        {
+            "arve_id": 663,
+            "klient": "Annika Tamm",
+            "summa": 321.84,
+            "tähtaeg": "2025-04-17",
+            "makstud": false
+        },
+        {
+            "arve_id": 664,
+            "klient": "Siim Kask",
+            "summa": 319.43,
+            "tähtaeg": "2025-06-03",
+            "makstud": false
+        },
+        {
+            "arve_id": 665,
+            "klient": "Martin Maasikas",
+            "summa": 412.53,
+            "tähtaeg": "2025-05-16",
+            "makstud": true
+        },
+        {
+            "arve_id": 666,
+            "klient": "Laura Maasikas",
+            "summa": 155.21,
+            "tähtaeg": "2025-03-19",
+            "makstud": true
+        },
+        {
+            "arve_id": 667,
+            "klient": "Juhan Kask",
+            "summa": 316.18,
+            "tähtaeg": "2025-06-01",
+            "makstud": true
+        },
+        {
+            "arve_id": 668,
+            "klient": "Siim Lepp",
+            "summa": 276.67,
+            "tähtaeg": "2025-05-04",
+            "makstud": false
+        },
+        {
+            "arve_id": 669,
+            "klient": "Juhan Lepp",
+            "summa": 126.92,
+            "tähtaeg": "2025-04-03",
+            "makstud": false
+        },
+        {
+            "arve_id": 670,
+            "klient": "Kadri Pärn",
+            "summa": 188.93,
+            "tähtaeg": "2025-04-12",
+            "makstud": false
+        },
+        {
+            "arve_id": 671,
+            "klient": "Martin Pärn",
+            "summa": 419.75,
+            "tähtaeg": "2025-04-04",
+            "makstud": false
+        },
+        {
+            "arve_id": 672,
+            "klient": "Mari Maasikas",
+            "summa": 489.08,
+            "tähtaeg": "2025-03-31",
+            "makstud": true
+        },
+        {
+            "arve_id": 673,
+            "klient": "Juhan Nõmm",
+            "summa": 326.64,
+            "tähtaeg": "2025-05-04",
+            "makstud": false
+        },
+        {
+            "arve_id": 674,
+            "klient": "Mari Vaher",
+            "summa": 431.36,
+            "tähtaeg": "2025-03-30",
+            "makstud": true
+        },
+        {
+            "arve_id": 675,
+            "klient": "Tõnu Kask",
+            "summa": 421.95,
+            "tähtaeg": "2025-03-31",
+            "makstud": true
+        },
+        {
+            "arve_id": 676,
+            "klient": "Martin Pärn",
+            "summa": 248.13,
+            "tähtaeg": "2025-04-08",
+            "makstud": true
+        },
+        {
+            "arve_id": 677,
+            "klient": "Kadri Kask",
+            "summa": 189.86,
+            "tähtaeg": "2025-05-07",
+            "makstud": true
+        },
+        {
+            "arve_id": 678,
+            "klient": "Laura Saar",
+            "summa": 425.98,
+            "tähtaeg": "2025-04-13",
+            "makstud": false
+        },
+        {
+            "arve_id": 679,
+            "klient": "Laura Mänd",
+            "summa": 321.13,
+            "tähtaeg": "2025-04-02",
+            "makstud": false
+        },
+        {
+            "arve_id": 680,
+            "klient": "Laura Kuusk",
+            "summa": 314.54,
+            "tähtaeg": "2025-06-01",
+            "makstud": true
+        },
+        {
+            "arve_id": 681,
+            "klient": "Tõnu Saar",
+            "summa": 310.44,
+            "tähtaeg": "2025-06-09",
+            "makstud": false
+        },
+        {
+            "arve_id": 682,
+            "klient": "Juhan Lepp",
+            "summa": 497.38,
+            "tähtaeg": "2025-04-30",
+            "makstud": false
+        },
+        {
+            "arve_id": 683,
+            "klient": "Annika Lepp",
+            "summa": 186.33,
+            "tähtaeg": "2025-03-27",
+            "makstud": false
+        },
+        {
+            "arve_id": 684,
+            "klient": "Kalle Kuusk",
+            "summa": 165.12,
+            "tähtaeg": "2025-05-28",
+            "makstud": true
+        },
+        {
+            "arve_id": 685,
+            "klient": "Martin Pärn",
+            "summa": 389.8,
+            "tähtaeg": "2025-03-29",
+            "makstud": false
+        },
+        {
+            "arve_id": 686,
+            "klient": "Laura Pärn",
+            "summa": 162.9,
+            "tähtaeg": "2025-03-14",
+            "makstud": false
+        },
+        {
+            "arve_id": 687,
+            "klient": "Kadri Mänd",
+            "summa": 321.08,
+            "tähtaeg": "2025-04-02",
+            "makstud": true
+        },
+        {
+            "arve_id": 688,
+            "klient": "Juhan Tamm",
+            "summa": 177.9,
+            "tähtaeg": "2025-05-16",
+            "makstud": true
+        },
+        {
+            "arve_id": 689,
+            "klient": "Tõnu Saar",
+            "summa": 135.51,
+            "tähtaeg": "2025-04-22",
+            "makstud": false
+        },
+        {
+            "arve_id": 690,
+            "klient": "Tõnu Kuusk",
+            "summa": 12.95,
+            "tähtaeg": "2025-05-30",
+            "makstud": false
+        },
+        {
+            "arve_id": 691,
+            "klient": "Martin Tamm",
+            "summa": 347.57,
+            "tähtaeg": "2025-04-20",
+            "makstud": true
+        },
+        {
+            "arve_id": 692,
+            "klient": "Kadri Lepp",
+            "summa": 484.57,
+            "tähtaeg": "2025-04-23",
+            "makstud": true
+        },
+        {
+            "arve_id": 693,
+            "klient": "Mari Pärn",
+            "summa": 466.95,
+            "tähtaeg": "2025-04-26",
+            "makstud": false
+        },
+        {
+            "arve_id": 694,
+            "klient": "Kalle Kask",
+            "summa": 160.7,
+            "tähtaeg": "2025-05-17",
+            "makstud": false
+        },
+        {
+            "arve_id": 695,
+            "klient": "Siim Pärn",
+            "summa": 323.97,
+            "tähtaeg": "2025-03-18",
+            "makstud": false
+        },
+        {
+            "arve_id": 696,
+            "klient": "Siim Pärn",
+            "summa": 244.09,
+            "tähtaeg": "2025-05-29",
+            "makstud": false
+        },
+        {
+            "arve_id": 697,
+            "klient": "Mari Maasikas",
+            "summa": 347.09,
+            "tähtaeg": "2025-03-23",
+            "makstud": false
+        },
+        {
+            "arve_id": 698,
+            "klient": "Laura Saar",
+            "summa": 123.0,
+            "tähtaeg": "2025-04-22",
+            "makstud": true
+        },
+        {
+            "arve_id": 699,
+            "klient": "Laura Maasikas",
+            "summa": 231.0,
+            "tähtaeg": "2025-04-19",
+            "makstud": false
+        },
+        {
+            "arve_id": 700,
+            "klient": "Annika Saar",
+            "summa": 465.96,
+            "tähtaeg": "2025-05-12",
+            "makstud": true
+        }
+    ]
+}
